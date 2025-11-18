@@ -25,3 +25,17 @@ A serverless URL Shortener built using **AWS Lambda**, **API Gateway**, and **Dy
 {
   "originalURL": "https://example.com"
 }
+
+## 🔧 Technologies Used
+
+- AWS Lambda   
+- DynamoDB  
+- CloudWatch  
+- Python  
+
+---
+
+## 👨‍💻 Author
+
+Ahmed Hamed  
+serverless -url shortener
